@@ -1,0 +1,29 @@
+<!DOCTYPE html>  
+<html lang="pl-PL">  
+     <title>Z40 Zawadzki 2P</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!-- polskie litery mają działad(uzupełnij w kodzie strony meta) --> 
+<!-- title -> Z40 oraz nazwisko ucznia --> 
+<body> 
+ <div style="color:red;font-size:50px;"> 
+    <script language="JavaScript"> 
+  var x=prompt("podaj argument x=",""); 
+               var x_zaw=parseFloat(x).toFixed(2); 
+//zmienna x_kow (zmieo _kow na Twoje nazwisko) 
+//document.write(napisz tekst--> wykonał Jan Kowalski);
+    document.write("Wykonał Tymon Zawadzki <br>");
+    document.write("czytany argument x="+x_zaw+"<br>");     
+ 
+                 function f_zaw(x_zaw) { 
+                            if(x_zaw>=1) {return 1;} 
+                            if((x_zaw=>-2)&&(x_zaw<1)) {return x_zaw*x_zaw;} 
+                            if(x_zaw<-2) {return 4;} 
+                  } 
+ 
+               document.write("f("+x_zaw+")="+f_zaw(x_zaw)+"<br>"); 
+ 
+           </script> 
+ </div> 
+ </body> 
+</html> 
+<!--  Zawadzki Z40_JS  --> 
