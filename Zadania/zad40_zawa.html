@@ -15,10 +15,11 @@
     document.write("czytany argument x="+x_zaw+"<br>");     
  
                  function f_zaw(x_zaw) { 
-                            if(x_zaw>=1) {return 1;} 
-                            if((x_zaw=>-2)&&(x_zaw<1)) {return x_zaw*x_zaw;} 
-                            if(x_zaw<-2) {return 4;} 
-                  } 
+                            if(x_zaw>=2) {return 9;}
+                            if((x_zaw>-2)&&(x_zaw<0)) {return (x_zaw+1)*(x_zaw+1);} 
+                            if((x_zaw>=0)&&(x_zaw<2)) {return x_zaw*x_zaw*x_zaw+1;} 
+                            if(x_zaw<=-2) {return 1;} 
+                 } 
  
                document.write("f("+x_zaw+")="+f_zaw(x_zaw)+"<br>"); 
  

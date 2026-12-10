@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+    <textarea cols="130" rows="90">
+        <!DOCTYPE html>
+        <html lang="pl">
+        <head>
+            <meta charset="UTF-8">
+            <meta name="viewport" content="width=device-width, initial-scale=1.0">
+            <title>Z41 Zawadzki 2P</title>
+        </head>
+        <body>
+            <h1>PROSTE DZIAŁANIA</h1>
+            <br><br><br>
+
+            <h2>Zawadzki klasa 2P</h2>
+            <label for="liczba1">Podaj pierwszą liczbę: </label>
+            <input type="number" id="liczba1" value="1">
+
+            <br><br>
+
+            <label for="liczba2">Podaj drugą liczbę: </label>
+            <input type="number" id="liczba2" value="3">
+            
+            <script>
+                function WinOpen_t()  
+                    { 
+        window.open("zad41t_zawa.html","okienko_z41t","toolbar=no,directories=no,menubar=no,height=600,width=600,top=200,left=200");
+                    }
+
+
+                let liczba1 = document.getElementById("liczba1");
+                let liczba2 = document.getElementById("liczba2");
+
+                
+
+                function dodawanie() {
+                    var x1 = parseFloat(liczba1.value);
+                    var x2 = parseFloat(liczba2.value);
+
+                    var suma = x1 + x2;
+                    //alert(x1 + " + " + x2 + " = " + suma);
+                    document.getElementById("wynik").innerHTML =
+                    "Wynik działania wynosi: " + suma;
+                }
+
+                function odejmowanie() {
+                    var x1 = parseFloat(liczba1.value);
+                    var x2 = parseFloat(liczba2.value);
+
+                    var suma = x1 - x2;
+                    //alert(x1 + " - " + x2 + " = " + suma);
+                    document.getElementById("wynik").innerHTML =
+                    "Wynik działania wynosi: " + suma;
+                }
+
+                function mnozenie() {
+                    var x1 = parseFloat(liczba1.value);
+                    var x2 = parseFloat(liczba2.value);
+
+                    var suma = x1 * x2;
+                    //alert(x1 + " * " + x2 + " = " + suma);
+                    document.getElementById("wynik").innerHTML =
+                    "Wynik działania wynosi: " + suma;
+                }
+                
+                function dzielenie() {
+                    var x1 = parseFloat(liczba1.value);
+                    var x2 = parseFloat(liczba2.value);
+
+                    var suma = x1 / x2;
+                    //alert(x1 + " / " + x2 + " = " + suma);
+                    document.getElementById("wynik").innerHTML =
+                    "Wynik działania wynosi: " + suma;
+                }
+            </script>
+            
+            <br><br>
+            <input type="button" name="przycisk" value="Dodawanie" onclick="dodawanie()" />
+            <input type="button" name="przycisk" value="Odejmowanie" onclick="odejmowanie()" />
+            <input type="button" name="przycisk" value="Mnozenie" onclick="mnozenie()" />
+            <input type="button" name="przycisk" value="Dzielenie" onclick="dzielenie()" />
+            <input type="button" value="Teoria-Zawadzki" onclick="window.location.href='zad41t_zawa.html'">
+            <br><br>
+            <div id="wynik"></div>
+        </body>
+        </html>
+    </textarea>
+</body>
+</html>

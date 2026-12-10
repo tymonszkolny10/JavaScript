@@ -1,11 +1,56 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pl">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Teoria zad41 Zawadzki</title>
 </head>
-<body>
-    
-</body>
+<body><b>
+    1.<br>
+    < label for="a">Podaj pierwszą liczbę:</ label> < input type="number" id="a"> 
+    Ta linijka kodu HTML tworzy interfejs użytkownika składający się z etykiety (label)[opis 
+    wprowadzania danych, czyli tekst przed polem input]  i pola do wprowadzania danych 
+    (input) w języku JavaScript (oraz HTML).  label   i   input współpracują między sobą.<br> 
+    Oto szczegółowy opis działania każdego elementu: 
+    < label for="a">Podaj pierwszą liczbę:</ label>: Jest to element etykiety 77 
+    (< label>), który jest używany do identyfikacji pola formularza. Atrybut for w 
+    etykiecie odnosi się do identyfikatora (id) elementu formularza, do którego etykieta 
+    jest przypisana. W tym przypadku, for="a" oznacza, że etykieta jest przypisana do 
+    pola formularza z identyfikatorem id="a". Tekst Podaj pierwszą liczbę: jest 
+    wyświetlany jako opis pola formularza, pomagając użytkownikowi zrozumieć, jakie 
+    informacje powinien wprowadzić. <br>
+    < input type="number" id="a">: Jest to element formularza (< input>), który 
+    pozwala użytkownikowi na wprowadzenie danych. Atrybut type="number" określa, 
+    że pole przyjmie tylko wartości liczbowe, co oznacza, że użytkownik może 
+    wprowadzić tylko liczby (całkowite oraz zmiennoprzecinkowe, w zależności od 
+    przeglądarki i ustawień regionalnych). Atrybut id="a" nadaje temu polu formularza 
+    unikalny identyfikator, który może być używany w JavaScript i CSS do manipulacji 
+    lub stylizacji tego elementu. <br>
+    W praktyce, połączenie etykiety z polem formularza poprzez for i id ułatwia użytkownikom 
+    korzystanie z formularzy, szczególnie w przypadku osób korzystających z czytników ekranu, 
+    ponieważ po kliknięciu na etykietę, fokus zostaje automatycznie przesunięty do przypisanego 
+    pola formularza, co ułatwia wprowadzanie danych.
+    <br><br>
+    2. <br>
+    < input type="button" value="DODAWANIE" onclick="suma()"> <br>
+ 
+    Wykonanie przycisku o nazwie DODAWANIE i z takim samym napisem, kliknięcie myszką 
+    uruchamia funkcję suma().
+    <br><br>
+    3. <br>
+    var a = document.getElementById("a").value; <br>
+ 
+    wpisanie do zmiennej "a" wartości z elementu o Id "a"  (zbieżnośd nazw) 
+    <br><br>
+    4. <br>
+    if (a == "" || b == "") <br>
+ 
+    sprawdzenie czy pola "a"  lub  "b" są puste. 
+    <br><br>
+    5. <br>
+    document.getElementById("wynik").innerHTML = "Wynik działania wynosi: " + suma; <br>
+ 
+    pobranie wartości Id  o nazwie "wynik" i wyprowadzenie w oknie przeglądarki tekstu  
+    "Wynik działania wynosi: "   oraz wartości zmiennej suma; 
+</body></b>
 </html>

@@ -17,7 +17,14 @@
 
     <label for="liczba2">Podaj drugą liczbę: </label>
     <input type="number" id="liczba2" value="3">
+    
     <script>
+        function WinOpen_t()  
+               { 
+window.open("zad41t_zawa.html","okienko_z41t","toolbar=no,directories=no,menubar=no,height=600,width=600,top=200,left=200");
+               }
+
+
         let liczba1 = document.getElementById("liczba1");
         let liczba2 = document.getElementById("liczba2");
 
@@ -28,7 +35,9 @@
             var x2 = parseFloat(liczba2.value);
 
             var suma = x1 + x2;
-            alert(x1 + " + " + x2 + " = " + suma);
+            //alert(x1 + " + " + x2 + " = " + suma);
+            document.getElementById("wynik").innerHTML =
+            "Wynik działania wynosi: " + suma;
         }
 
         function odejmowanie() {
@@ -36,7 +45,9 @@
             var x2 = parseFloat(liczba2.value);
 
             var suma = x1 - x2;
-            alert(x1 + " - " + x2 + " = " + suma);
+            //alert(x1 + " - " + x2 + " = " + suma);
+            document.getElementById("wynik").innerHTML =
+            "Wynik działania wynosi: " + suma;
         }
 
         function mnozenie() {
@@ -44,7 +55,9 @@
             var x2 = parseFloat(liczba2.value);
 
             var suma = x1 * x2;
-            alert(x1 + " * " + x2 + " = " + suma);
+            //alert(x1 + " * " + x2 + " = " + suma);
+            document.getElementById("wynik").innerHTML =
+            "Wynik działania wynosi: " + suma;
         }
         
         function dzielenie() {
@@ -52,17 +65,21 @@
             var x2 = parseFloat(liczba2.value);
 
             var suma = x1 / x2;
-            alert(x1 + " / " + x2 + " = " + suma);
+            //alert(x1 + " / " + x2 + " = " + suma);
+            document.getElementById("wynik").innerHTML =
+            "Wynik działania wynosi: " + suma;
         }
 
 
     </script>
+    
     <br><br>
     <input type="button" name="przycisk" value="Dodawanie" onclick="dodawanie()" />
     <input type="button" name="przycisk" value="Odejmowanie" onclick="odejmowanie()" />
     <input type="button" name="przycisk" value="Mnozenie" onclick="mnozenie()" />
     <input type="button" name="przycisk" value="Dzielenie" onclick="dzielenie()" />
-    <a href="zad41t_zawa.html" type="button">Teoria-Zawadzki</a>
-    <input type="button" name="przycisk" value="Teoria-Zawadzki">
+    <input type="button" value="Teoria-Zawadzki" onclick="window.location.href='zad41t_zawa.html'">
+    <br><br>
+    <div id="wynik"></div>
 </body>
 </html>
